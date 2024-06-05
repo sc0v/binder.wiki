@@ -6,4 +6,4 @@ Binder is a Spring Carnival management application built for [Carnegie Mellon Sp
 ## What is this Wiki for?
 This Wiki is meant to help Binder contributors with learning how to set up the Binder development environment, best practices for development, and how to deploy Binder changes to production.
 
-If you're new here, you should probably look at the [Setting up Binder Development] page first.
+If you're new here, you should probably look at the [Setting Up Binder Development](https://github.com/sc0v/binder/wiki/Setting-Up-Binder-Development) page first.

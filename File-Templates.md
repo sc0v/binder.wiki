@@ -7,7 +7,7 @@ Use this template when creating a view that takes up a whole page (basically any
 <% update_document_title(add: 'Browser Title') %>
     <!-- Update the list of links at the top of the page
     to show the path to the current page -->
-<% update_breadcrumbs(add: link_to('Link Back', organization_path(@organization))) %>
+<% update_breadcrumbs(add: link_to('Link Back', link_back(@link))) %>
 <% update_breadcrumbs(add: 'Current Page (No Link!)') %>
     <!-- Show which item in navigation the page falls under (Organizations, People, etc. ) --> 
 <% nav(active: 'organizations') %>

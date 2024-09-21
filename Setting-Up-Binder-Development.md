@@ -26,6 +26,6 @@ Occasionally, we want to run other commands related to Binder for testing (e.g. 
 For MacOS or Linux users, it may be worthwhile to alias `docker-compose exec web` since you may need to use it a lot. To do this:
 1. `vim ~/.bashrc` to edit your terminal preferences
 2. At the bottom of the file (press 'i' to edit the file), add `alias binder='docker-compose exec web`
-3. Exit the file by typing Esc + ':' + 'q' + '!' + Enter
+3. Exit the file by typing Esc + ':' + 'w' + 'q' + Enter
 4. `source ~/.bashrc` to load the changes to your current terminal session.
 5. Now just run `binder COMMAND_NAME` to run commands!

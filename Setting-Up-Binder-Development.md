@@ -37,9 +37,8 @@ Occasionally, we want to run other commands related to Binder for testing (e.g. 
 
 >`docker-compose exec web COMMAND_NAME`.
 
-For MacOS or Linux users, it may be worthwhile to alias `docker-compose exec web` since you may need to use it a lot. To do this:
-1. `vim ~/.bashrc` to edit your terminal preferences
-2. At the bottom of the file (press 'i' to edit the file), add `alias binder='docker-compose exec web'`
-3. Exit the file by typing Esc + ':' + 'w' + 'q' + Enter
-4. `source ~/.bashrc` to load the changes to your current terminal session.
-5. Now just run `binder COMMAND_NAME` to run commands!
+For MacOS or Linux users, we also have a `binder` bash script to run rails commands easily. Simply run
+
+>`./binder [command to run]`
+
+to run the command. Note that if you get a "Permission Denied" error, you may need to run `chmod +x run.bash` and try again.

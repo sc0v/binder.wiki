@@ -28,9 +28,9 @@ to close the Docker container.
 ### MacOS or Linux:
 Once the Binder Docker image has been built, start the Binder image by running 
 
->`./run.bash`
+>`./binder rails s`
 
-Note that if you get a "Permission Denied" error, you may need to run `chmod +x run.bash` and try again.
+Note that if you get a "Permission Denied" error, you may need to run `chmod +x binder` and try again.
 
 ## Run Other Rails Commands
 Occasionally, we want to run other commands related to Binder for testing (e.g. `rails console`). You can run any traditional rails command by running 
@@ -41,4 +41,4 @@ For MacOS or Linux users, we also have a `binder` bash script to run rails comma
 
 >`./binder [command to run]`
 
-to run the command. Note that if you get a "Permission Denied" error, you may need to run `chmod +x run.bash` and try again.
+to run the command. Note that if you get a "Permission Denied" error, you may need to run `chmod +x binder` and try again.

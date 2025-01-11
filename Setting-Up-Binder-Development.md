@@ -10,18 +10,18 @@ Fork Binder using the "Fork" Button in the top right of the Github screen, and c
 Binder uses Docker to manage dependencies and make setting up your development environment easier! If you don't already have docker on your computer, visit [https://www.docker.com/](https://www.docker.com/) to download Docker Desktop.
 
 Then, before the first time running Binder you need to build the Binder Docker image that includes all of the code and dependencies required to run Binder using 
->`docker-compose build`.
+>`docker compose build`.
 
 ## Run Binder Locally
 ### Windows:
 Once the Binder Docker image has been built, start the Binder image by running 
 
->`docker-compose up --watch`
+>`docker compose up --watch`
 
 After a few seconds, Binder should be running at [http://localhost:3000/](http://localhost:3000/)!
 
 **Note:** After you've closed Binder (Using Ctrl+C), be sure to run 
->`docker-compose down`
+>`docker compose down`
 
 to close the Docker container.
 
@@ -35,7 +35,7 @@ Note that if you get a "Permission Denied" error, you may need to run `chmod +x 
 ## Run Other Rails Commands
 Occasionally, we want to run other commands related to Binder for testing (e.g. `rails console`). You can run any traditional rails command by running 
 
->`docker-compose exec web COMMAND_NAME`.
+>`docker compose exec web COMMAND_NAME`.
 
 For MacOS or Linux users, we also have a `binder` bash script to run rails commands easily. Simply run
 

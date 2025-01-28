@@ -1,6 +1,6 @@
 Follow these instructions to get Binder running locally on your computer for testing and development!
 
-This guide assumes you are familiar with creating folders in your operating system's terminal and have `git` installed (Run `git --version` from the command line to check) 
+This guide assumes you are familiar with creating folders in your operating system's terminal and have `git` installed (Run `git --version` from the command line to check). Instructions to install git can be found at [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ## Fork and clone the Binder repository on Github
 Fork Binder using the "Fork" Button in the top right of the Github screen, and clone your forked repository

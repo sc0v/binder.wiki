@@ -42,3 +42,6 @@ For MacOS or Linux users, we also have a `binder` bash script to run rails comma
 >`./binder [command to run]`
 
 to run the command. Note that if you get a "Permission Denied" error, you may need to run `chmod +x binder` and try again.
+
+## VSCode Extension
+VSCode doesn't support Ruby syntax highlighting natively. A Ruby LSP Extension such as [Shopify's](https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-lsp) can make it easier to figure out what's going on in a Rails file.

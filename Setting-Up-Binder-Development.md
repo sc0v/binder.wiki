@@ -4,7 +4,7 @@ This guide assumes you are familiar with creating folders in your operating syst
 
 ## Fork and clone the Binder repository on Github
 Fork Binder using the "Fork" Button in the top right of the Github screen, and clone your forked repository
->`git clone https://github.com/link_to/your_binder`
+>`git clone https://github.com/link_to/your_binder binder`
 
 ## Set up dependencies for Binder development
 Binder uses Docker to manage dependencies and make setting up your development environment easier! If you don't already have docker on your computer, visit [https://www.docker.com/](https://www.docker.com/) to download Docker Desktop.

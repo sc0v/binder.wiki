@@ -20,6 +20,11 @@ Once the Binder Docker image has been built, start the Binder image by running
 
 After a few seconds, Binder should be running at [http://localhost:3000/](http://localhost:3000/)!
 
+**Note:** If you run into an error about pending migrations your first time running Binder, run the following two commands to set up the database:
+> `docker compose exec web rails db:migrate`
+
+> `docker compose exec web rails db:fixtures:load`
+
 **Note:** After you've closed Binder (Using Ctrl+C), be sure to run 
 >`docker compose down`
 
@@ -31,6 +36,11 @@ Once the Binder Docker image has been built, start the Binder image by running
 >`./binder rails s`
 
 Note that if you get a "Permission Denied" error, you may need to run `chmod +x binder` and try again.
+
+**Note:** If you run into an error about pending migrations your first time running Binder, run the following two commands to set up the database:
+> `./binder rails db:migrate`
+
+> `./binder rails db:fixtures:load`
 
 ## Run Other Rails Commands
 Occasionally, we want to run other commands related to Binder for testing (e.g. `rails console`). You can run any traditional rails command by running 

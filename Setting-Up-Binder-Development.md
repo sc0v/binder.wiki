@@ -21,7 +21,7 @@ Binder uses Docker to manage dependencies and make setting up your development e
 **Note for Windows Users**: Since you're running Binder through an Ubuntu subsystem and not your computer itself, it may be easier to download Docker through the command line. Read [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/) for more information. 
 
 Then, before the first time running Binder you need to build the Binder Docker image that includes all of the code and dependencies required to run Binder using 
->`docker compose build`.
+>`docker compose -f docker/development/compose.yml build`.
 
 ## Run Binder Locally
 Once the Binder Docker image has been built, start the Binder image by running 
